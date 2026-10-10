@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Week 4 lecture</title>
+</head>
+<body>
+  <img src="images/coffee-shop.jpg" alt="coffee shop" />   
+  <img src="https://upload.wikimedia.org/wikipedia/commons/4/41/Sunflower_from_Silesia2.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" alt="sunflower"  width="50%" height="50%" />
+<a href="https://google.ca" target="_blank">Google</a> 
+<a href="#cakes">Jump to cakes menu</a>
+<p>
+  Lorem ipsum dolor sit, amet consectetur adipisicing elit. Nobis at,
+  dignissimos ratione doloremque rerum non rem cum laudantium quia consectetur,
+  saepe perferendis aperiam iste reprehenderit fugit ipsa, excepturi impedit.
+  Saepe.
+</p>
+<p>
+  Lorem ipsum dolor sit, amet consectetur adipisicing elit. Nobis at,
+  dignissimos ratione doloremque rerum non rem cum laudantium quia consectetur,
+  saepe perferendis aperiam iste reprehenderit fugit ipsa, excepturi impedit.
+  Saepe.
+</p>
+<ul id="cakes">
+  <li>Red Velvet</li>
+  <li>Tiramisu</li>
+  <li>Black Forest</li>
+</ul>
+<form action="thanks.html" method="post"></form>
+<label for="fullname">Name</label>
+  <input id="fullname">
+</form>
+</body>
+</html>
