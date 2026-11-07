@@ -1,0 +1,176 @@
+/* http://meyerweb.com/eric/tools/css/reset/ 
+   v2.0 | 20110126
+   License: none (public domain)
+*/
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+}
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure, 
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+body {
+	line-height: 1;
+}
+ol, ul {
+	list-style: none;
+}
+blockquote, q {
+	quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+	content: '';
+	content: none;
+}
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+
+/* Lone Starfish - Midterm- Jana Alarab */
+
+/*inheritance - targeting the body tag */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.4;
+    background-color: #aad4cf;
+    color: #222222;
+}
+/* class selector - centres the page */
+.container {
+    width: 70%;
+    margin: 0 auto;
+    background-color: #d3ece6;
+}
+/* section headings */
+h2 {
+    font-size: 22px;
+    margin: 20px 0 10px 0;
+}
+/* header - lets the title be positioned over the image */
+header {
+    position: relative;
+}
+/* header image */
+header img {
+    display: block;
+    width: 100%;
+}
+/* site title - positioned over the header image */
+header h1 {
+    position: absolute;
+    top: 50%;
+    width: 100%;
+    text-align: center;
+    font-size: 48px;
+    color: #ffffff;
+}
+/* navigation list - keeps the floated links inside */
+nav ul {
+    overflow: hidden;
+}
+/* navigation items side by side */
+nav li {
+    float: left;
+    width: 33%;
+    text-align: center;
+    border-right: 1px solid #999999;
+}
+/* no line after the last navigation item */
+nav li:last-child {
+    border-right: none;
+}
+/* navigation links */
+nav a {
+    display: block;
+    padding: 12px 0;
+    color:#222222;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+/* hover effect for navigation links */
+nav a:hover {
+    background-color: #aad4cf;
+}
+/* article - keeps the image inside */
+article {
+    overflow: hidden;
+}
+/* article image - text wraps around it */
+article img {
+    float: left;
+    width: 25%;
+    margin: 0 16px 10px 0;
+}
+/* article paragraph - text wraps around the image */
+article p {
+    font-size: 13px;
+}
+/*facts list - adds the bullets back after the reset */
+.facts {
+    list-style-type: disc;
+    padding-left: 20px;
+    font-size: 13px;
+} 
+/*form border*/
+fieldset {
+    border: 1px solid #555555;
+    padding: 16px;
+} 
+/* labels - display on their own line */
+label {
+    display: block;
+    margin-top: 10px;
+    font-size: 13px;
+}  
+/*text boxes */
+#name,
+#email,
+#message {
+    width: 97%;
+    padding: 5px;
+    border: 1px solid #cccccc;
+    display: block;
+} 
+/* radio questions */
+form p {
+    margin: 20px 0 5px 0;
+}  
+/* radio labels - display on the same line as the buttons */
+.radio-label {
+    display: inline-block;
+}
+/* send button*/
+#send {
+    display: block;
+    margin-top: 10px;
+    font-size: 11px;
+    text-transform: uppercase;
+}
+/* footer */
+footer {
+    text-align: right;
+    font-size: 12px;
+    padding: 10px 20px;
+}

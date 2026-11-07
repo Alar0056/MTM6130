@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lone Starfish</title>
+    <!-- Link to the external stylesheet -->
+     <link rel="stylesheet" href="css/main.css">
+     </head>
+<body>
+    <!-- container: centres the whole page -->
+    <div class="container">
+        <!-- ==== Header === -->
+         <!-- Header image with the site title positioned over it -->
+         <header class="header">
+             <img src="images/lone-starfish-wide.jpg" alt="Starfish">
+             <h1>Lone Starfish</h1>
+         </header>
+         <!-- ==== Navigation====-->
+          <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Story</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+          </nav>
+          <!-- ==== Main content === -->
+          <main>
+            <!-- Article: image floats left with the text wrapped around it -->
+             <article id="story">
+                <h2> Life of a Starfish</h2>
+                <img src="images/lone-starfish.jpg" alt="Starfish">
+                <p> Swallower catla Black angelfish grunter striped bass scissor-tail rasbora; slender mola. Snapper catalufa silver driftfish, kaluga lungfish boga greeneye, "french angelfish peamouth halfbeak batfish Australian prowfish mouthbrooder." Gibberfish tui chub mooneye smoothtongue; amur pike barbeled houndshark dwarf loach beachsalmon archerfish longfin fingerfish, thornfish: plownose chimaera gurnard. Dragon goby long-finned char bluntnose knifefish aruana eelpout elasmobranch snipefish; rock bass sea devil trunkfish. Australian herring barbel Mexican golden trout, killifish bonito; northern anchovy. Waryfish, "lionfish; longfin smelt; leopard danio dragonfish," Lost River sucker, mojarra. Modoc sucker northern clingfish mudsucker x-ray tetra squaretail jackfish. Paradise fish cuchia Redhorse sucker ayu Ganges shark rockling flyingfish pearleye mahi-mahi yellow weaver: ghost pipefish ide armoured catfish halibut. Torpedo; leopard danio minnow leatherjacket hardhead catfish wobbegong trench squeaker crestfish, halibut glowlight danio sailback scorpionfish unicorn fish. Tadpole cod ricefish Shingle Fish emperor drum yellow-edged moray velvet catfish flabby whalefish. Featherfin knifefish plaice pike eel tarwhine Black triggerfish pearl danio cownose ray. Merluccid hake, platy peamouth humuhumunukunukuapua'a barred danio. Black dragonfish, stingray lightfish Australian lungfish searobin false trevally, dottyback.</p>
+                </article>
+                <!--Facts: unordered list -->
+                <section>
+                <h2> Facts About Starfish</h2>
+                <ul class="facts">
+                    <li>Starfish are not fish, they are echinoderms.</li>
+                    <li>Starfish can regenerate lost arms.</li>
+                    <li>Starfish have a water vascular system that helps them move and feed.</li>
+                    <li>Starfish can have up to 40 arms, depending on the species.</li>
+                    </ul>
+                </section>
+                <!-- ==== Contact form: every input is linked to its label -->
+                <section id="contact">
+                    <h2>Contact to learn more</h2>
+                    <form action="#" method="post">
+                        <fieldset>
+                            <label for="name"> Your Name</label>
+                            <input type="text" id="name" name="name">
+                            <label for="email">Your Email</label>
+                            <input type="email" id="email" name="email">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" name="message" rows="4"></textarea>
+                            <!--Radio buttons share the same name so only one can be picked-->
+                            <p> Would you like to visit the starfish?</p>   
+                            <label for="yes" class="radio-label">Yes</label>
+                            <input type="radio" id="yes" name="visit" value="yes">
+                            <label for="no" class="radio-label">No</label>
+                            <input type="radio" id="no" name="visit" value="no">
+                            <label for="maybe" class="radio-label">Maybe</label>
+                            <input type="radio" id="maybe" name="visit" value="maybe">
+                            <input type="submit" id="send" value="Send">    
+                        </fieldset>
+                    </form>
+                </section>
+            </main>
+            <!--==== Footer ====-->
+            <footer>
+                <p>&copy; Lone Starfish. </p>
+            </footer>
+        </div>
+        <!-- End container-->
+
+    </body>
+</html>
