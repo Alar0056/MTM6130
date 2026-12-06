@@ -1,0 +1,34 @@
+body{
+    background-color: #aad4cf;
+}
+
+/* By default, children of a flex box container will remain on a singlw line. */
+
+.child{
+    width: 5%;
+    height: 20%;
+    background-color: #d3ece6;
+    margin: 10px 5px;
+
+
+    border: 1px solid rgb(243, 238, 238);
+    border-radius: 5px;
+
+    text-align: center;
+    line-height: 100px;
+    color: rgb(236, 224, 224);
+    font-size: 20px;
+}
+
+.parent{
+  margin:100px;
+  background-color: #d3ece6;
+  display: flex;
+  /* flex direction: column-reverse, row, row-reverse, column ;
+
+}
+  .parent{
+  display: flex;
+  flex-direction: row;
+  flex-wrap: none; /*flex-wrap: wrap; */
+  }
